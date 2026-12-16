@@ -1,0 +1,294 @@
+a.bouton {
+    display: inline-block;
+    padding: 5px;
+    text-decoration: none;
+}
+a.bouton::after{ 
+  content: "";
+  display: block;
+  height: 4px;
+  background: rgb(210, 179, 238);
+  border-radius: 4px;
+  margin-top: 5px;
+  transform: scaleX(0);
+  transition: transform 0.5s;
+}
+a.bouton:hover::after {
+  transform: scaleX(1);
+}
+a.bouton_1 {
+    display: inline-block;
+    padding: 5px;
+    text-decoration: none;
+}
+a.bouton_1::after{ 
+  content: "";
+  display: block;
+  height: 4px;
+  background: linear-gradient(to left,#c1e1ff,red,#c1e1ff);
+  background-size: 200% 100%; 
+  animation: slide 15s linear infinite;
+  border-radius: 4px;
+  margin-top: 5px;
+  transform: scaleX(0);
+  transition: transform 0.5s;
+}
+a.bouton_1:hover::after {
+  transform: scaleX(1);
+}
+
+a.bouton_2 {
+    display: inline-block;
+    padding: 5px;
+    text-decoration: none;
+}
+a.bouton_2::after{ 
+  content: "";
+  display: block;
+  height: 4px;
+  background: linear-gradient(135deg,orange,turquoise,orange);
+  background-size: 200% 100%; 
+  animation: slide 15s linear infinite;
+  border-radius: 4px;
+  margin-top: 5px;
+  transform: scaleX(0);
+  transition: transform 0.5s;
+}
+a.bouton_2:hover::after {
+  transform: scaleX(1);
+}
+nav{
+  position: sticky; /*ne bouge pas pendant le defilement*/
+  top: 0px  ; /*a 0 px du haut de la fenetre*/
+  margin-left: -10px;
+  margin-right: -10px;
+  margin-top: -32px;
+  background-color: white;/*couelur de fond*/
+  padding: 20px; /*le probleme d'espace que l'on avait est resolu*/
+  z-index: 10; /*le menu passe devat le contenu*/
+
+}
+
+#aire_texte_b{
+  border-radius: 25px;
+  border: 4px solid white;
+  background-color:white;
+  font-size: 25px;
+  padding: 10px;
+  margin-left: 20px;
+  margin-top: 75px;
+  margin-bottom: 100px;
+  width: 700px;
+  height: auto;
+  text-align: center;
+}
+#aire_texte_f{
+  border-radius: 25px;
+  border: 4px solid white;
+  background-color:white;
+  font-size: 25px;
+  padding: 10px;
+  margin-left: 600px; /* CORRIGE (commentaire) : ca pousse le texte vers la DROITE, pas vers la gauche */
+  /* ANCIEN : max-width: 700x;   <- faute de frappe, l'unite 'x' n'existe pas */
+  max-width: 700px; /* CORRIGE : il fallait 'px' */
+  margin-top: auto;
+  width: 700px;
+  height: auto;
+  text-align: center;
+}
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 150px ;
+  list-style-type: none;
+  padding: 0;
+  margin: 0 ; /*taille du menu*/
+}   
+ul a{
+  color: black;
+}
+
+#Center{
+  font-family: "Poppins", sans-serif; /*police*/
+  font-weight: 700;
+  text-align: center; /*au centre de la page*/
+  margin-top:-10px ;
+  margin-left: -15px;
+  margin-right: -15px;
+  font-size: 48px;
+  background: linear-gradient(to left,plum,rgb(185, 70, 185),pink,plum);
+  background-size: 200% 100%; 
+  animation: slide 15s linear infinite;
+  padding: 10px;
+}
+#Center_2{
+  font-family: "Poppins", sans-serif; /*police*/
+  font-weight: 700;
+  text-align: center; /*au centre de la page*/
+  margin-top:-10px ;
+  margin-left: -15px;
+  margin-right: -15px;
+  font-size: 48px;
+  background: linear-gradient(to left,#c1e1ff,red,#c1e1ff);
+  background-size: 200% 100%; 
+  animation: slide 15s linear infinite;
+  padding: 10px;
+}
+#Center_3{
+  font-family: "Poppins", sans-serif; /*police*/
+  font-weight: 700;
+  text-align: center; /*au centre de la page*/
+  margin-top:-10px ;
+  margin-left: -15px;
+  margin-right: -15px;
+  font-size: 48px;
+  background: linear-gradient(135deg,orange,turquoise,orange);
+  background-size: 200% 200%;            /* plus grand en largeur ET en hauteur */
+  animation: diagonal 10s ease-in-out infinite alternate;
+  padding: 10px;
+
+}
+@keyframes slide {
+  from { background-position: 200% 50%; }
+  to   { background-position: 0% 50%; }
+}
+
+video, audio{
+  display: block; /* devient un block qui peut avoir des marges */
+  margin: 0 auto;
+  max-width: 100%;
+  margin-top: 50px;
+  border-radius: 16px; /*sert a arrondir les bords*/
+}
+
+iframe{
+  display: block; /*devient un block qui peut avoir des marges*/
+  margin: 0 auto;
+  max-width: 100%;
+  margin-top: 50px;
+  border-radius: 36px;
+}
+#Gone{
+  float: right ;
+  margin: 75px 50px 100px 0px; /* haut / droite / bas / gauche */
+  border-radius: 12px;
+}
+#Casa{
+  float: left;
+  margin: 30px 0px 0px 150px;  /* haut / droite / bas / gauche */
+  border-radius: 10px;
+
+}
+
+h2{
+  text-align: center;
+}
+
+.spotify_type{
+  width: 400px;
+  height: 400px;
+  margin: 40px auto;
+  margin-top: 5px ;
+  padding: 0px;
+  background: rgb(228, 228, 228);
+  border-radius: 30px;
+  text-align: center;
+}
+
+.couverture{
+  width: 100%;
+  border-radius: 28px ;
+}
+
+.spotify_type audio{
+  width: 100%;
+  margin-top: -50px;
+}
+
+#Livres_descr {
+  
+  border-radius: 25px;
+  background: white;
+  font-size: 23px;
+  padding: 10px;
+  width: auto;
+  height: auto;
+  text-align: center;
+  margin: 10px 400px 10px 400px;
+}
+#body1 {
+  background: linear-gradient(to left,#c1e1ff,red,#c1e1ff);
+  background-size: 200% 100%; 
+  animation: slide 15s linear infinite;
+
+}
+#body2{
+  background: linear-gradient(135deg,orange,turquoise,orange);
+  background-size: 200% 200%;            /* plus grand en largeur ET en hauteur */
+  animation: diagonal 10s ease-in-out infinite alternate;
+}
+#body3{
+  /* ANCIEN (INVALIDE) : on ne peut pas melanger un angle (135deg) et 'to left' dans un meme degrade
+     background: linear-gradient(135deg, to left,plum,rgb(128, 14, 128),pink,plum); */
+  background: linear-gradient(135deg, plum, rgb(128, 14, 128), pink, plum); /* CORRIGE : un seul sens (l'angle) */
+  background-size: 200% 200%;            /* plus grand en largeur ET en hauteur */
+  animation: diagonal 10s ease-in-out infinite alternate;
+  width: auto;
+  /* ANCIEN : height: 570px;   <- hauteur fixe, le contenu deborde si le texte est plus long */
+  min-height: 570px; /* CORRIGE : hauteur MINIMALE, la boite grandit avec son contenu */
+  margin-top: 50px;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+@keyframes diagonal {
+  from { background-position: 100% 100%;  }       /* CORRIGE (commentaire) : depart = en bas a droite */
+  to   { background-position: 0% 0%; }   /* CORRIGE (commentaire) : arrivee = en haut a gauche */
+}
+#brr{
+  margin-bottom: 50px;
+  font-size: 50px;
+  font-family:"Caprasimo","Cooper Black", Georgia, serif; /*police*/
+}
+#brr2{
+  font-size: 50px;
+  font-family:"Caprasimo","Cooper Black", Georgia, serif; /*police*/
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* 2 colonnes de même largeur */
+  gap: 40px;                        /* espace entre les cartes */
+  max-width: 1200px;
+  margin: 40px auto;                /* centré */
+  padding: 0 20px;
+}
+
+.titre {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  text-align: center;
+  font-size: 28px;
+  background: linear-gradient(to left, plum, rgb(185, 70, 185), pink, plum);
+  background-size: 200% 100%;
+  animation: slide 15s linear infinite;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 16px;
+  /* ANCIEN : margin: 10 0 10px;   <- '10' sans unite est invalide (seul 0 peut s'ecrire sans unite) */
+  margin: 10px 0 10px; /* CORRIGE */
+}
+
+.texte {
+  border: 4px solid transparent;
+  border-radius: 25px;
+  background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, purple, pink, purple) border-box;
+  font-size: 23px;
+  padding: 10px;
+  text-align: center; /* CORRIGE (a adapter : left, center, right ou justify) */
+    margin: 10px; /* CORRIGE */
+}
